@@ -1,6 +1,6 @@
 ---
 name: sigmaos-data-quality-monitoring-maintenance
-description: Maintain SigmaOS-data-quality-monitoring (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-data-quality-monitoring (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-data-quality-monitoring Maintenance & Parity Skill
