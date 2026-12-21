@@ -1,6 +1,6 @@
 # SigmaOS-data-quality-monitoring Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem
 
 ## Component contract
 

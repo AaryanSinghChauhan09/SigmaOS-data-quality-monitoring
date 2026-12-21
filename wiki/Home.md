@@ -1,10 +1,10 @@
 # SigmaOS-data-quality-monitoring
 
-No GitHub description is set; component scope remains unclassified
+> Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem
 
 ## Overview
 
-`SigmaOS-data-quality-monitoring` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-data-quality-monitoring` — > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
