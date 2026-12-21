@@ -7,7 +7,7 @@ description = "> Data Science Tools — Quality Monitoring — Data science and 
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-data-quality-monitoring"]
 depends_on = []
 
 [maturity]
