@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-quality-monitoring`
 - **Maturity:** Implemented
 - **Language:** rust
 
