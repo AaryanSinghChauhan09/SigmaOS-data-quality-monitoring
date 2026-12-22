@@ -3,7 +3,7 @@ name = "SigmaOS-data-quality-monitoring"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "> Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem"
+description = "Data-quality monitoring registry CLI with persistent key/value store"
 upstream = []
 
 [contract]

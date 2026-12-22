@@ -7,7 +7,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-data-quality-monitoring
-- **Description:** > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Data-quality monitoring registry CLI with persistent key/value store
 - **Implementation:** Rust — 3 source file(s), ~336 LOC + 1 shell script(s), ~77 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2

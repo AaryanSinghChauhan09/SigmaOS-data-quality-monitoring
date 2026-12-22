@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem.
+- **Description:** Data-quality monitoring registry CLI with persistent key/value store
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-quality-monitoring` · Version `0.1.0` · Kind `service_daemon` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

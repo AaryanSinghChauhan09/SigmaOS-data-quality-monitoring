@@ -1,6 +1,6 @@
 # SigmaOS-data-quality-monitoring
 
-- **Description:** > Data Science Tools — Quality Monitoring — Data science and analytics integration. Part of the SigmaOS ecosystem
+- **Description:** Data-quality monitoring registry CLI with persistent key/value store
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~326 non-empty LOC
 - **Tests:** `tests/` present
